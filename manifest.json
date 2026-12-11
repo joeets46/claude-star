@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Ulduz",
+  "version": "0.1.0",
+  "description": "claude.ai-də istənilən mesajı ulduzla və bir kliklə ona qayıt.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

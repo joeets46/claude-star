@@ -1,0 +1,72 @@
+#ulduz-add,
+#ulduz-rail button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #e8a400;
+  font-size: 20px;
+  line-height: 1;
+  padding: 4px;
+}
+
+#ulduz-add {
+  position: fixed;
+  z-index: 9999;
+}
+
+#ulduz-add[hidden],
+#ulduz-rail[hidden] {
+  display: none;
+}
+
+#ulduz-rail {
+  position: fixed;
+  top: 100px;
+  z-index: 9998;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ulduz-item {
+  position: relative;
+}
+
+/* Ulduzun üstünə gələndə mesajın başlığı görünür. */
+.ulduz-card {
+  display: none;
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: 240px;
+  gap: 6px;
+  align-items: flex-start;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  color: #222;
+  font-size: 13px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.ulduz-card span {
+  flex: 1;
+  cursor: pointer;
+}
+
+#ulduz-rail .ulduz-remove {
+  font-size: 13px;
+  color: #888;
+  padding: 0;
+}
+
+.ulduz-item:hover .ulduz-card {
+  display: flex;
+}
+
+.ulduz-flash {
+  outline: 2px solid #e8a400;
+  outline-offset: 6px;
+  border-radius: 8px;
+}
